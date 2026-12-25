@@ -155,3 +155,23 @@ footer {
     min-height: 0;
   }
 }
+
+.search {
+  display: grid;
+  margin-top: 1.5rem;
+  gap: 0.5rem;
+  color: #ddd6ff;
+  font-size: 0.9rem;
+}
+.search input {
+  font: inherit;
+  border: 1px solid #645f85;
+  background: #23213e;
+  color: white;
+  padding: 1rem;
+  border-radius: 1rem;
+  min-width: 0;
+}
+.search input::placeholder {
+  color: #c2bfd6;
+}
