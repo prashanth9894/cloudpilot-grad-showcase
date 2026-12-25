@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Orbit / Graduation showcase</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="#top" id="top"><i aria-hidden="true">✦</i> Orbit</a
+      ><a href="#projects">Exhibits ↓</a>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="tag">Class of 2026 &nbsp; / &nbsp; Student exhibition</p>
+          <h1>Ideas in<br />motion<span>.</span></h1>
+          <p>
+            Meet six student teams turning final-year projects into working
+            prototypes.
+          </p>
+          <a class="cta" href="#projects">Explore the gallery ↘</a>
+        </div>
+        <svg viewBox="0 0 420 420" aria-hidden="true">
+          <defs>
+            <radialGradient id="sun" cx="30%" cy="24%" r="76%">
+              <stop stop-color="#ffe48d" />
+              <stop offset=".5" stop-color="#ff8655" />
+              <stop offset="1" stop-color="#d93b58" />
+            </radialGradient>
+            <radialGradient id="moon" cx="25%" cy="24%" r="74%">
+              <stop stop-color="white" />
+              <stop offset="1" stop-color="#7660ed" />
+            </radialGradient>
+          </defs>
+          <circle cx="210" cy="210" r="184" fill="#292643" />
+          <g fill="none" stroke="#aaa4e1">
+            <circle cx="210" cy="210" r="155" stroke-dasharray="2 7" />
+            <ellipse
+              cx="210"
+              cy="210"
+              rx="207"
+              ry="77"
+              transform="rotate(-28 210 210)"
+            />
+          </g>
+          <circle fill="url(#sun)" cx="210" cy="210" r="116" />
+          <path
+            d="M28 305 Q68 391 306 223 Q414 147 392 113"
+            fill="none"
+            stroke="#e7e0ff"
+            stroke-width="4"
+          />
+          <circle fill="url(#moon)" cx="300" cy="232" r="35" />
+          <circle cx="77" cy="137" r="9" fill="#ffa579" />
+          <path
+            d="M314 44l6 19 19 6-19 6-6 19-6-19-19-6 19-6z"
+            fill="#e8ff81"
+          />
+        </svg>
+      </section>
+      <section id="projects">
+        <div class="heading">
+          <h2>Exhibit guide</h2>
+          <div role="group" aria-label="Filter exhibits">
+            <button aria-pressed="true">All</button
+            ><button aria-pressed="false">Software</button
+            ><button aria-pressed="false">Hardware</button>
+          </div>
+        </div>
+        <p id="total" role="status">6 exhibits</p>
+        <div class="grid">
+          <article data-track="Software">
+            <small>01 / Software</small>
+            <h3>CloudPilot</h3>
+            <p>
+              Compare two versions of a web app without taking the original
+              offline.
+            </p>
+            <b>Lab A · Desk 01</b>
+          </article>
+          <article data-track="Hardware">
+            <small>02 / Hardware</small>
+            <h3>Leafline</h3>
+            <p>
+              See a soil sensor turn a dry planter into a watering reminder.
+            </p>
+            <b>Studio · Desk 02</b>
+          </article>
+          <article data-track="Software">
+            <small>03 / Software</small>
+            <h3>Campus Seats</h3>
+            <p>Watch two browsers compete for the final workshop seat.</p>
+            <b>Lab A · Desk 03</b>
+          </article>
+          <article data-track="Hardware">
+            <small>04 / Hardware</small>
+            <h3>Clear Air</h3>
+            <p>
+              Compare air quality readings from different spots around campus.
+            </p>
+            <b>Studio · Desk 04</b>
+          </article>
+          <article data-track="Software">
+            <small>05 / Software</small>
+            <h3>Quiet Maps</h3>
+            <p>Find a quiet reading spot using a student-made campus map.</p>
+            <b>Lab A · Desk 05</b>
+          </article>
+          <article data-track="Hardware">
+            <small>06 / Hardware</small>
+            <h3>Lightshift</h3>
+            <p>
+              Move a hand over a sensor to adjust a desk lamp without touching
+              it.
+            </p>
+            <b>Studio · Desk 06</b>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>Orbit / Sample exhibition for a CloudPilot demonstration</footer>
+  </body>
+</html>
